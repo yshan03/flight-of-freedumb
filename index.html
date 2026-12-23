@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flight of Freedumb</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./code/index-CDTi5YHV.js"></script>
+    <link rel="stylesheet" crossorigin href="./code/index-CGCUZGVE.css">
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <section id="menu" class="loading">
+      <div class="stage">
+        <h1>
+          <span class="flight-of">Flight of</span>
+          <span class="freedumb">Free<em>dumb</em></span>
+        </h1>
+        <p id="status" role="status">Loading…</p>
+        <progress id="progress" max="1" value="0" aria-label="Loading"></progress>
+        <button id="resume" type="button">Click to take flight</button>
+        <p id="resume-message" role="alert"></p>
+
+        <nav>
+          <button type="button" aria-controls="controls" aria-expanded="false">Controls</button>
+          <button type="button" aria-controls="settings" aria-expanded="false">Settings</button>
+        </nav>
+
+        <div id="controls" class="panel" hidden>
+          <dl class="keys">
+            <div><dt>Mouse</dt><dd>Steer</dd></div>
+            <div><dt>W</dt><dd>Fly forward. Let go to hover</dd></div>
+            <div><dt>A / D</dt><dd>Turn hard</dd></div>
+            <div><dt>Space</dt><dd>Flap to speed up</dd></div>
+            <div><dt>Shift</dt><dd>Fold the wings and dive</dd></div>
+            <div><dt>S</dt><dd>Spread the wings to slow down</dd></div>
+            <div><dt>F</dt><dd>Land. Press W to take off again</dd></div>
+            <div><dt>Right-click</dt><dd>Hold to look around</dd></div>
+            <div><dt>V</dt><dd>Circle around the dragon</dd></div>
+            <div><dt>T</dt><dd>Change the time of day</dd></div>
+            <div><dt>R</dt><dd>Return to the start</dd></div>
+            <div><dt>M</dt><dd>Map. Travel to another region</dd></div>
+            <div><dt>H</dt><dd>Hide the minimap and buttons</dd></div>
+            <div><dt>Esc</dt><dd>Pause</dd></div>
+          </dl>
+        </div>
+
+        <div id="settings" class="panel" hidden>
+          <label>Mouse sensitivity <input id="sensitivity" type="range" /></label>
+          <label>Volume <input id="volume" type="range" /></label>
+          <label>Time of day <select id="daytime"></select></label>
+          <label>Graphics quality
+            <select id="quality">
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+          <label><input id="invert" type="checkbox" /> Invert vertical look</label>
+          <label><input id="shake" type="checkbox" /> Camera shake at high speed</label>
+        </div>
+      </div>
+    </section>
+
+    <section id="minimap" aria-label="Minimap" hidden>
+      <div class="picture"><canvas></canvas></div>
+      <div class="marker"></div>
+      <span class="north">N</span>
+    </section>
+
+    <p id="hint" role="status" hidden></p>
+
+    <button id="map-button" type="button" hidden>Map (M)</button>
+
+    <section id="map" aria-label="World map" hidden>
+      <header>
+        <h2>Choose where to go</h2>
+        <button class="close" type="button">Close (M)</button>
+      </header>
+      <div class="board">
+        <canvas></canvas>
+        <p class="drawing">Drawing the map…</p>
+        <div class="marker"></div>
+      </div>
+    </section>
+
+  </body>
+</html>
