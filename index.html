@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Flight of Freedumb</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./code/index-BEyb9zNE.js"></script>
-    <link rel="stylesheet" crossorigin href="./code/index-CGCUZGVE.css">
+    <script type="module" crossorigin src="./code/index-DYKUyXJH.js"></script>
+    <link rel="stylesheet" crossorigin href="./code/index-BYcEtIFE.css">
   </head>
   <body>
     <canvas id="scene"></canvas>
@@ -15,12 +15,11 @@
       <div class="stage">
         <h1>
           <span class="flight-of">Flight of</span>
-          <span class="freedumb">Free<em>dumb</em></span>
+          <span class="freedumb">Freedumb</span>
         </h1>
         <p id="status" role="status">Loading…</p>
         <progress id="progress" max="1" value="0" aria-label="Loading"></progress>
         <button id="resume" type="button">Click to take flight</button>
-        <p id="resume-message" role="alert"></p>
 
         <nav>
           <button type="button" aria-controls="controls" aria-expanded="false">Controls</button>
@@ -56,6 +55,13 @@
               <option value="medium">Medium</option>
               <option value="high">High</option>
             </select>
+          </label>
+          <label>
+            <input id="steady" type="checkbox" />
+            <span>
+              Steady frame rate
+              <small>Less lag, especially on long flights. Turn it off for smoother motion on a powerful computer.</small>
+            </span>
           </label>
           <label><input id="invert" type="checkbox" /> Invert vertical look</label>
           <label><input id="shake" type="checkbox" /> Camera shake at high speed</label>
